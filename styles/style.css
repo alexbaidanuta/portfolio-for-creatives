@@ -291,9 +291,8 @@ svg {
 }
 
 /* Adds a dashed border to help you see the box while you're designing */
-.border {
-  border: 1px dashed var(--color-accent-primary); /* This uses your custom accent color */
-  /* TODO: Delete this later – it’s just here to help you see the box while you work */
+
+ 
 }
 
 /* ---------------------- */
@@ -1405,7 +1404,7 @@ to keep your styles reusable and consistent.
   }
 
   h1 {
-    font-size: 2.2rem;
+    font-size: 1.8rem;
     font-weight: 350;
   }
 
