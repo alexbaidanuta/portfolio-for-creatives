@@ -82,6 +82,9 @@
 /* File for adding accordion functionality to expand/collapse content sections */
 @import url("accordian.css");
 
+/* Adds an optional hover effect that lifts a card and leaves a shadow behind. */
+@import url("hover-lift-shadow.css");
+
 /* 
 ██    ██  █████  ██████  ██  █████  ██████  ██      ███████ ███████ 
 ██    ██ ██   ██ ██   ██ ██ ██   ██ ██   ██ ██      ██      ██      
@@ -291,9 +294,6 @@ svg {
 }
 
 /* Adds a dashed border to help you see the box while you're designing */
-
- 
-}
 
 /* ---------------------- */
 /* ✍️  Typography Helpers */
@@ -882,9 +882,7 @@ a.nav-link-primary:hover {
   align-items: center;
   flex-direction: column;
   padding: var(--padding-small);
-  background-color: var(
-    --color-overlay-primary
-  ); /* Background color of the overlay */
+
   transition:
     opacity var(--duration-normal),
     visibility var(--duration-normal);
