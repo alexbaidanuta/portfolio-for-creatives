@@ -36,12 +36,27 @@
   <body class="about-page">
     <header class="hero-header">
       <ul class="nav-branding">
-        <li><a href="work.html" class="custom-navigation">Work</a></li>
+        <!-- Logo (standalone LI) -->
         <li class="nav-branding-logo">
-          <a href="index.html"><img src="assets/branding-images/logo.svg" /></a>
+          <a href="index.html">
+            <img
+              src="assets/branding-images/logo.svg"
+              alt="Your portfolio logo"
+            />
+          </a>
         </li>
-        <li>
-          <a href="sketchbook.html" class="custom-navigation">Sketchbook</a>
+        <li class="nav-branding-item">
+          <ul class="nav-branding-group">
+            <li class="nav-branding-item">
+              <a href="work.html" class="nav-link-primary">Work</a>
+            </li>
+            <li class="nav-branding-item">
+              <a href="sketchbook.html" class="nav-link-primary">Sketchbook</a>
+            </li>
+            <li class="nav-branding-item">
+              <a href="about.html" class="nav-link-primary">About</a>
+            </li>
+          </ul>
         </li>
       </ul>
     </header>
@@ -85,6 +100,22 @@
           people, and that's what continues to drive my passion for art and
           storytelling.
         </p>
+        <p>
+          <strong>Currently reading:</strong>
+          <a
+            href="https://leagueofcomicgeeks.com/comics/series/207023/teen-titans"
+            target="_blank"
+            >Teen Titans by Kyle Higgins</a
+          >
+        </p>
+        <p>
+          <strong>Currently playing:</strong>
+          <a
+            href="https://www.playstation.com/en-ca/games/batman-arkham-knight/?srsltid=AY6E960IhSdk-DNLe65-mUESbuzu66QCWPNVSVsK1ppAFMAxFCxxixT_"
+            target="_blank"
+            >Batman: Arkham Knight</a
+          >
+        </p>
       </li>
     </ul>
     <ul class="footer-global">
@@ -92,8 +123,16 @@
         <h2>Talk to me!</h2>
         <p>
           Feel free to reach out with any questions, collaborations, or just to
-          chat about design.
+          chat about illustration or design.
         </p>
+        <ul class="footer-socials-list">
+          <li class="footer-item">
+            <a href="mailto:alexbaidanuta@gmail.com" target="_blank"
+              >alexbaidanuta@gmail.com</a
+            >
+          </li>
+        </ul>
+        <p></p>
       </li>
 
       <li class="footer-contact-social">
@@ -114,9 +153,10 @@
       </li>
 
       <li class="footer-full-width">
-        <p><a href="#top">Smooth scroll to the top</a></p>
         <p class="footer-fineprint">
-          &copy; <span id="copyright-years">2026-</span> Alex Baidanuta
+          &copy; <span id="copyright-years">2026-</span>
+          <span class="heart">❤</span>
+          Alex Baidanuta
         </p>
         <script>
           document.getElementById("copyright-years").textContent +=

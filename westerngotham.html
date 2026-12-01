@@ -82,16 +82,52 @@
         </figure>
       </main>
     </div>
-    <div class="footer-global-wrapper">
-      <h2>Minimal Footer</h2>
-      <div class="footer-full-width">
-        <p class="footer-fineprint">
-          &copy; 2020-2025. Hand crafted with
-          <span class="heart">❤</span>
-          by James Neufeld.
+    <ul class="footer-global">
+      <li class="footer-tagline">
+        <h2>Talk to me!</h2>
+        <p>
+          Feel free to reach out with any questions, collaborations, or just to
+          chat about illustration or design.
         </p>
-      </div>
-    </div>
+        <ul class="footer-socials-list">
+          <li class="footer-item">
+            <a href="mailto:alexbaidanuta@gmail.com" target="_blank"
+              >alexbaidanuta@gmail.com</a
+            >
+          </li>
+        </ul>
+        <p></p>
+      </li>
+
+      <li class="footer-contact-social">
+        <h2>Contact & Social</h2>
+        <ul class="footer-socials-list">
+          <li class="footer-item">
+            <a href="https://www.instagram.com/alexbaidanuta/">Instagram</a>
+          </li>
+          <li class="footer-item">
+            <a href="https://www.linkedin.com/in/alex-baidanuta-56a305296/"
+              >LinkedIn</a
+            >
+          </li>
+          <li class="footer-item">
+            <a href="https://www.behance.net/alexbaidanuta">Behance</a>
+          </li>
+        </ul>
+      </li>
+
+      <li class="footer-full-width">
+        <p class="footer-fineprint">
+          &copy; <span id="copyright-years">2026-</span>
+          <span class="heart">❤</span>
+          Alex Baidanuta
+        </p>
+        <script>
+          document.getElementById("copyright-years").textContent +=
+            new Date().getFullYear();
+        </script>
+      </li>
+    </ul>
 
     <div id="myID" class="bottomMenu hide">
       <a href="project-1.html">Previous Project</a>

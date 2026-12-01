@@ -64,9 +64,6 @@
 /* File for animation effects that make elements blink */
 @import url("make-something-blink.css");
 
-/* File for adding a glitch animation to your 404 error page */
-@import url("error.css");
-
 /* File for adding text stroke (outline) effect */
 @import url("text-stroke.css");
 
@@ -161,7 +158,7 @@
   /* Special Elements */
   --color-icon-heart: darkred;
   --color-text-holding-footer: #f8f8ff;
-  --color-bg-selection: #5200ff;
+  --color-bg-selection: #ffa2a2;
   --color-shadow-stroke: rgba(0, 0, 0, 0.4);
   /* Assets */
   --image-noise-texture: url(/assets/temp/noise.svg);
@@ -243,6 +240,7 @@ body {
   background: var(
     --color-bg-selection
   ); /* Uses your custom color for highlighted text */
+  color:;
 }
 
 /* ---------------------------------------- */
@@ -1301,7 +1299,7 @@ a.nav-link-primary:hover {
 /* A great 404 page is a chance to leave a memorable impression when visitors land on a page that doesn't exist. Consider customizing this page to be more engaging, humorous, or on-brand with your site. Check out error.css for the gradient and glitch effect. */
 
 .error-headline-wrapper {
-  width: 85%;
+  width: 55%;
   display: flex;
   flex-direction: column;
   flex: 1;

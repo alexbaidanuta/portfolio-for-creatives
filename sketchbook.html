@@ -38,15 +38,28 @@
   <body class="play-page">
     <header class="hero-header">
       <ul class="nav-branding">
-        <li><a href="work.html" class="custom-navigation">Work</a></li>
+        <!-- Logo (standalone LI) -->
         <li class="nav-branding-logo">
-          <a href="index.html"
-            ><img
+          <a href="index.html">
+            <img
               src="assets/branding-images/logo.svg"
-              alt="A wordmark titled Alex Baidanuta"
-          /></a>
+              alt="Your portfolio logo"
+            />
+          </a>
         </li>
-        <li><a href="about.html" class="custom-navigation">About</a></li>
+        <li class="nav-branding-item">
+          <ul class="nav-branding-group">
+            <li class="nav-branding-item">
+              <a href="work.html" class="nav-link-primary">Work</a>
+            </li>
+            <li class="nav-branding-item">
+              <a href="sketchbook.html" class="nav-link-primary">Sketchbook</a>
+            </li>
+            <li class="nav-branding-item">
+              <a href="about.html" class="nav-link-primary">About</a>
+            </li>
+          </ul>
+        </li>
       </ul>
     </header>
     <section class="full-width-section-content flex-row padding-medium">
@@ -111,7 +124,7 @@
           <li class="masonry-item">
             <a
               href="assets/sketchbook-page/charcoal-edgy-drawing.jpg"
-              data-lightbox="project-1"
+              data-lightbox="sketchbook"
               data-title="First ever charcoal portrait, 2023"
             >
               <figure class="project-image">
@@ -130,7 +143,7 @@
           <li class="masonry-item">
             <a
               href="assets/sketchbook-page/sea-goddess-face-sketch.JPG"
-              data-lightbox="Sea Goddess original sketch"
+              data-lightbox="sketchbook"
               data-title="Original developement sketch of The Sea Goddess, 2025."
             >
               <figure class="project-image">
@@ -149,7 +162,7 @@
           <li class="masonry-item">
             <a
               href="assets/sketchbook-page/jericho-gods-sketches.jpg"
-              data-lightbox="project-3"
+              data-lightbox="sketchbook"
               data-title="Jericho God Form Sketches, 2025"
             >
               <figure class="project-image">
@@ -168,7 +181,7 @@
           <li class="masonry-item">
             <a
               href="assets/sketchbook-page/Ucharcoal-life-drawing-woman.jpg"
-              data-lightbox="Charcoal Life Drawing at Basic Inquiry, 2026"
+              data-lightbox="sketchbook"
               data-title="Charcoal life Drawing at Basic Inquiry, 2026"
             >
               <figure class="project-image">
@@ -187,7 +200,7 @@
           <li class="masonry-item">
             <a
               href="assets/sketchbook-page/two-face-sketch.JPG"
-              data-lightbox="digital sketch of two face"
+              data-lightbox="sketchbook"
               data-title="Two-Face digital sketch, 2026"
             >
               <figure class="project-image">
@@ -206,7 +219,7 @@
           <li class="masonry-item">
             <a
               href="assets/sketchbook-page/jason-todd-panel-redraw-with-reference.jpg"
-              data-lightbox="project-6"
+              data-lightbox="sketchbook"
               data-title="DC Comics study of Red Hood (Original panel by Daniele Di Nicuolo ) 2026"
             >
               <figure class="project-image border">
@@ -225,7 +238,7 @@
           <li class="masonry-item">
             <a
               href="assets/sketchbook-page/21-savage-painting.jpg"
-              data-lightbox="project-7"
+              data-lightbox="sketchbook"
               data-title="Tiny oil painting of 21 Savage, 2024"
             >
               <figure class="project-image border">
@@ -244,7 +257,7 @@
           <li class="masonry-item">
             <a
               href="assets/sketchbook-page/man-oil-portrait.jpg"
-              data-lightbox="project-8"
+              data-lightbox="sketchbook"
               data-title="Oil painting practice, 2024"
             >
               <figure class="project-image border">
@@ -263,7 +276,7 @@
           <li class="masonry-item">
             <a
               href="assets/sketchbook-page/coloured-pencil-smoker.jpg"
-              data-lightbox="project-9"
+              data-lightbox="sketchbook"
               data-title="Coloured pencil drawing of a smoker, 2026"
             >
               <figure class="project-image border">
@@ -282,7 +295,7 @@
           <li class="masonry-item">
             <a
               href="assets/sketchbook-page/til-debt-do-us-part-character-sketches.jpg"
-              data-lightbox="project-10"
+              data-lightbox="sketchbook"
               data-title="Til Debt Do Us Part character sketches, 2026"
             >
               <figure class="project-image border">
@@ -307,12 +320,20 @@
         <h2>Talk to me!</h2>
         <p>
           Feel free to reach out with any questions, collaborations, or just to
-          chat about design.
+          chat about illustration or design.
         </p>
+        <ul class="footer-socials-list">
+          <li class="footer-item">
+            <a href="mailto:alexbaidanuta@gmail.com" target="_blank"
+              >alexbaidanuta@gmail.com</a
+            >
+          </li>
+        </ul>
+        <p></p>
       </li>
 
       <li class="footer-contact-social">
-        <h2>Where you might find me..</h2>
+        <h2>Contact & Social</h2>
         <ul class="footer-socials-list">
           <li class="footer-item">
             <a href="https://www.instagram.com/alexbaidanuta/">Instagram</a>
@@ -329,9 +350,9 @@
       </li>
 
       <li class="footer-full-width">
-        <p><a href="#top">Smooth scroll to the top</a></p>
         <p class="footer-fineprint">
           &copy; <span id="copyright-years">2026-</span>
+          <span class="heart">❤</span>
           Alex Baidanuta
         </p>
         <script>
