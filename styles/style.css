@@ -240,7 +240,7 @@ body {
   background: var(
     --color-bg-selection
   ); /* Uses your custom color for highlighted text */
-  color:;
+  color: 1;
 }
 
 /* ---------------------------------------- */
@@ -1336,7 +1336,7 @@ For common layout or effects, continue using the base utility classes
 to keep your styles reusable and consistent.
 */
 
-.play-page {
+.sketchbook-page {
   /* Add page-specific layout or container styles here */
 }
 
@@ -1410,7 +1410,8 @@ to keep your styles reusable and consistent.
   }
 
   h3 {
-    font-size: 1.625rem;
+    font-size: 1.2rem;
+    font-family: "Gothic A1", sans-serifdf;
   }
 
   .h1-full-width,

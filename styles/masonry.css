@@ -34,8 +34,24 @@
   backface-visibility: hidden;
 }
 
-.masonry-item:hover img {
-  opacity: 0.75;
+.masonry-item .project-image img {
+  backface-visibility: hidden;
+  transition: opacity 0.5s ease-in-out;
+}
+.masonry-item:hover
+  .project-image
+  .masonry-item
+  .project-image
+  img:nth-child(2) {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  opacity: 0;
+}
+
+.masonry-item:hover .project-image img:nth-child(2) {
+  opacity: 1;
 }
 
 /* 📱 Masonry layout for tablets
