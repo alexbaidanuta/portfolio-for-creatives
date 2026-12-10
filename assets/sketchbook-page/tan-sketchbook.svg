@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 639 627.36">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" width="639" height="604"/>
+    </clipPath>
+  </defs>
+  <g class="cls-2">
+    <rect class="cls-1" x="54.26" y="91.44" width="530" height="472.81" transform="translate(-77.06 99.07) rotate(-15.76)"/>
+  </g>
+  <image width="711" height="694" transform="translate(10.1) scale(.87)" xlink:href="../../../../portfolio/brown-sketchbook.png"/>
+</svg>

@@ -1172,6 +1172,38 @@ a.nav-link-primary:hover {
   justify-content: center;
   margin-bottom: 1rem;
 }
+
+.masonry-item {
+  margim-bottom: 2rem;
+  display: inline-block;
+  vertical-align: top;
+}
+
+/*Image Container */
+.masonry-item .project-image {
+  position: relative;
+}
+
+/*Both Images */
+.masonry-item .project-image img {
+  transition: opacity 0.5s ease-in-out;
+  backface-visibility: hidden;
+}
+
+/*Second Image sits over the first*/
+.masonry-item .project-image img:nth-child(2) {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+}
+
+/*Reveal Second Image on Hover */
+.masonry-item:hover .project-image img:nth-child(2) {
+  opacity: 1;
+}
+
 /* Project details section */
 .project-details {
   width: 100%;
