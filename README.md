@@ -149,7 +149,7 @@ For those who want to go beyond the basics, here are some advanced customization
 This project’s CSS is designed to be easy to read, edit, and customize—even if you’re just getting started with code.
 
 **Main Stylesheet: `style.css`**  
-The core styles live in style.css, with design tokens (like color and typography) stored as CSS variables at the top. This makes it quick and easy to adjust the entire theme by editing just a few values—perfect for learning how global styles work.
+The core styles live in style.css, with design tokens (like color and typography) stored as CSS at the top. This makes it quick and easy to adjust the entire theme by editing just a few values—perfect for learning how global styles work.
 
 **Responsive Design and Mobile-First Approach** The layout follows a mobile-first philosophy. It starts with styles optimized for small screens and uses media queries to adjust the design for larger devices (tablets, desktops). This approach ensures a smooth, responsive experience across all screen sizes.
 
