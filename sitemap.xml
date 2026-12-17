@@ -4,66 +4,68 @@
 
   <url>
        <loc>https://alexbaidanuta.com/</loc>
-       <lastmod>2026-12-01T19:57:46+00:00</lastmod>
+       <lastmod>2026-12-10T20:01:46+00:00</lastmod>
        <priority>1.0000</priority>
   </url>
-
+  <url>
+       <loc>https://alexbaidanuta.com/index.html</loc>
+       <lastmod>2026-12-10T20:01:46+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
   <url>
        <loc>https://alexbaidanuta.com/work.html</loc>
-       <lastmod>2026-12-01T19:57:46+00:00</lastmod>
+       <lastmod>2026-12-10T20:02:47+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://alexbaidanuta.com/sketchbook.html</loc>
-       <lastmod>2026-12-01T19:57:46+00:00</lastmod>
+       <lastmod>2026-12-10T20:02:27+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://alexbaidanuta.com/about.html</loc>
-       <lastmod>2026-12-01T19:57:46+00:00</lastmod>
+       <lastmod>2026-12-10T20:01:46+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://alexbaidanuta.com/Jericho.html</loc>
-       <lastmod>2026-12-01T19:57:46+00:00</lastmod>
+       <lastmod>2026-12-10T20:01:46+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://alexbaidanuta.com/Port-of-Oleris.html</loc>
-       <lastmod>2026-12-01T19:57:46+00:00</lastmod>
+       <lastmod>2026-12-10T20:01:46+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
-       <loc>https://alexbaidanuta.com/project-artik.html</loc>
-       <lastmod>2026-12-01T19:57:46+00:00</lastmod>
+       <loc>https://alexbaidanuta.com/artik.html</loc>
+       <lastmod>2026-12-10T20:01:46+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
   <url>
        <loc>https://alexbaidanuta.com/westerngotham.html</loc>
-       <lastmod>2026-12-01T19:57:46+00:00</lastmod>
+       <lastmod>2026-12-10T20:01:46+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
-
   <url>
-       <loc>https://alexbaidanuta.com/404.html</loc>
-       <lastmod>2026-12-01T19:57:46+00:00</lastmod>
-       <priority>0.4096</priority>
+       <loc>https://alexbaidanuta.com/capstone.html</loc>
+       <lastmod>2026-12-10T20:01:46+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-       <loc>https://alexbaidanuta.com/sitemap.xml</loc>
-       <lastmod>2026-12-01T19:57:46+00:00</lastmod>
-       <priority>0.4096</priority>
+       <loc>https://alexbaidanuta.com/capilanocourier.html</loc>
+       <lastmod>2026-12-10T20:01:46+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
   <url>
-       <loc>https://alexbaidanuta.com/illustration.html</loc>
-       <lastmod>2026-12-01T19:57:46+00:00</lastmod>
-       <priority>0.4096</priority>
+       <loc>https://alexbaidanuta.com/cha-cha-records.html</loc>
+       <lastmod>2026-12-10T20:01:46+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
-  
   <url>
-       <loc>https://alexbaidanuta.com/project-4.html</loc>
-       <lastmod>2026-12-01T19:57:46+00:00</lastmod>
-       <priority>0.3277</priority>
+       <loc>https://alexbaidanuta.com/selected-works.html</loc>
+       <lastmod>2026-12-10T20:01:46+00:00</lastmod>
+       <priority>0.6400</priority>
   </url>
 </urlset>
 
